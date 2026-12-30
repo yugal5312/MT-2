@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Dabas store</title>
+</head>
+<body>
+
+  <h1>Dabas store</h1>
+  <hr>
+
+  <table cellpadding="20">
+    <tr>
+      <td>
+        <img src="hp victus.png" alt="hp victus " width="400">
+      </td>
+      <td>
+        <h2>HP victus </h2>
+        <p>8 GB / 512 GB</p>
+        <p>Rating: 4.5 </p>
+        <p>10% off</p>
+        <h2>$21000 <del>$30560</del></h2>
+        <button>Buy Now</button>
+        <button>Add to Cart</button>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
